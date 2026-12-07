@@ -15,7 +15,7 @@
         transform: scale(1.05);
 
         .Icon > img {
-            filter: drop-shadow(0.25rem 0.25rem #dd0);
+            filter: drop-shadow(0.25rem 0.25rem rgba(#dd0, 0.38));
         }
     }
 
