@@ -25,6 +25,7 @@ body {
       Helvetica Neue,
       sans-serif;
     size: $base-font-size;
+    style: italic;
   }
 
   &:has(* > .page.dark) {

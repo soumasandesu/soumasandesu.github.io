@@ -4,17 +4,19 @@
     width: 100%;
     display: flex;
     border: 1px $primary-color solid;
-    background-color: #eee;
     border: {
-        radius: 10px;
+        radius: 0.5rem;
     }
     line-height: 1.25em;
     transition: box-shadow 0.1s, transform 0.1s, background-color 0.1s;
 
     &:not(.Disabled):hover {
-        box-shadow: 0 0 0.5rem 0 rgba(#000, 0.25);
+        box-shadow: 0.25rem 0.25rem 0 0 #dd0;
         transform: scale(1.05);
-        background-color: #fff;
+
+        .Icon > img {
+            filter: drop-shadow(0.25rem 0.25rem #dd0);
+        }
     }
 
     &, a, a:hover, a:active, a:focus, a:visited {
@@ -53,7 +55,7 @@
 
         // Touch shake animation
         &:active {
-            animation: shake-horizontal 1s linear both;
+            animation: shake-horizontal 0.8s linear both;
         }
     }
 

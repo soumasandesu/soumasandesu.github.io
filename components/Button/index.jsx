@@ -25,7 +25,7 @@ export default function Button({
         >
             {icon && (
                 <div className={styles.Icon}>
-                <Image
+                    <Image
                         src={icon}
                         alt=""
                         fill

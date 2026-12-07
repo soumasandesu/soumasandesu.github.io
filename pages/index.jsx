@@ -43,49 +43,6 @@ export default function Home({ buildDate }) {
           <br />
           相馬
         </Header>
-        <SelfIntroCollapsed>
-          <p>
-            A jack of all trades — cosplayer, IT guy, motorider, ... — but master of none.
-            <br />
-            周身刀，唔知係咪每張利嘅 Cosplayer / IT9 / 26友 / ……
-          </p>
-          <p>
-            Been coding since secondary education,
-            <br />
-            and even having some achievements on the HKGolden long time ago.
-            <br />
-            讀中學嘅時候已經識揼 code ，甚至喺好多年前嘅高登就已經小有成就。
-          </p>
-          <p>
-            In university, I accidentally joined the ACG Society,
-            <br />
-            organized some events, and started cosplaying at the same time.
-            <br />
-            (Might even accidentally created the precedent of having Event Helper who also Cosplays.)
-            <br />
-            大學時期誤打誤撞入咗漫 soc ，搞過吓活動，順勢嗰時開始出 cos 。
-            <br />
-            （甚至唔覺意開創咗 cos event staff 嘅先河。）。
-          </p>
-          <p>
-            Worked on projects from infrastructure to full-stack,
-            <br />
-            in a major platform company. However.
-            <br />
-            喺某大型平台公司負責過由 infrastructure 到 full-stack 嘅 project。但係。
-          </p>
-          <hr />
-          <p>
-            Dream 夢想：
-          </p>
-          <ul>
-            <li>
-              Go to ACG events in different countries and cosplay.
-              <br />
-              去各國嘅 event 出 cos。
-            </li>
-          </ul>
-        </SelfIntroCollapsed>
       </Section>
 
       <Section>
