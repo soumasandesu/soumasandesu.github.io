@@ -1,5 +1,5 @@
-$background-color: #fff;
-$primary-color: #333;
-$secondary-color: #bbb;
+$background-color: var(--background-color);
+$primary-color: var(--primary-color);
+$secondary-color: var(--secondary-color);
 
 $base-font-size: 16px;

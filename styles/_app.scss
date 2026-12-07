@@ -1,5 +1,38 @@
 @use "@/styles/vars.scss" as *;
 
+:root {
+  color-scheme: light;
+  --background-color: #fff;
+  --background-color-rgb: 255, 255, 255;
+  --primary-color: #333;
+  --primary-color-rgb: 51, 51, 51;
+  --secondary-color: #bbb;
+  --secondary-color-rgb: 187, 187, 187;
+  --page-dark-background-color: #000;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background-color: #121212;
+  --background-color-rgb: 18, 18, 18;
+  --primary-color: #e0e0e0;
+  --primary-color-rgb: 224, 224, 224;
+  --secondary-color: #888;
+  --secondary-color-rgb: 136, 136, 136;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --background-color: #121212;
+    --background-color-rgb: 18, 18, 18;
+    --primary-color: #e0e0e0;
+    --primary-color-rgb: 224, 224, 224;
+    --secondary-color: #888;
+    --secondary-color-rgb: 136, 136, 136;
+  }
+}
+
 html,
 body {
   margin: 0;
