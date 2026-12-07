@@ -41,11 +41,6 @@ export default function PagesNavigator({
         }
     }, []);
 
-    const cycleTheme = () => {
-        const nextTheme = themeModes[(themeModes.indexOf(theme) + 1) % themeModes.length];
-        applyTheme(nextTheme);
-    };
-
     return (
         <div
             className={ClassNames(styles.PagesNavigator, className)}
@@ -73,19 +68,33 @@ export default function PagesNavigator({
                     })}
                 </div>
             ))}
-            <button
-                type="button"
+            <div
                 className={styles.ThemeToggle}
-                onClick={cycleTheme}
                 aria-label={`Theme: ${theme}. Click to switch theme.`}
                 title="Switch between system, light, and dark themes"
             >
-                <span className={ClassNames({ [styles.Active]: theme === 'light' })}>☀️</span>
-                &nbsp;/&nbsp;
-                <span className={ClassNames({ [styles.Active]: theme === 'dark' })}>🌙</span>
-                &nbsp;/&nbsp;
-                <span className={ClassNames({ [styles.Active]: theme === 'system' })}>🖥️</span>
-            </button>
+                <button
+                    type="button"
+                    className={ClassNames({ [styles.Active]: theme === 'light' })}
+                    onClick={() => applyTheme('light')}
+                >
+                    ☀️
+                </button>
+                <button
+                    type="button"
+                    className={ClassNames({ [styles.Active]: theme === 'dark' })}
+                    onClick={() => applyTheme('dark')}
+                >
+                    🌙
+                </button>
+                <button
+                    type="button"
+                    className={ClassNames({ [styles.Active]: theme === 'system' })}
+                    onClick={() => applyTheme('system')}
+                >
+                    🖥️
+                </button>
+            </div>
         </div>
     );
 }
