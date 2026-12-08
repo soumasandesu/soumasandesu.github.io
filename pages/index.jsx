@@ -28,10 +28,10 @@ export default function Home({ buildDate }) {
       <Section>
         <Avatar
           srcSet={[
-            '/avatars/-2.jpg',
             '/avatars/-1.jpg',
             '/avatars/0.jpg',
             '/avatars/1.jpg',
+            '/avatars/a.png',
             '/avatars/2.jpg',
             '/avatars/3.jpg',
             '/avatars/4.jpg',
