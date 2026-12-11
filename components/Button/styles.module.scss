@@ -1,6 +1,7 @@
 @use "@/styles/vars.scss" as *;
 
 $animate-speed: 0.1s;
+$disabled-animate-speed: 0.4s;
 
 .Button {
     width: 100%;
@@ -54,11 +55,10 @@ $animate-speed: 0.1s;
     &.Disabled {
         opacity: 0.5;
         cursor: not-allowed;
+    }
 
-        // Touch shake animation
-        &:active {
-            animation: shake-horizontal 0.8s linear both;
-        }
+    &.DisabledClicked {
+        animation: shake-horizontal $disabled-animate-speed linear both;
     }
 
     @keyframes shake-horizontal {
