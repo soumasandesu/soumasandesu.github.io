@@ -1,5 +1,7 @@
 @use "@/styles/vars.scss" as *;
 
+$animate-speed: 0.1s;
+
 .Button {
     width: 100%;
     display: flex;
@@ -8,14 +10,14 @@
         radius: 0.5rem;
     }
     line-height: 1.25em;
-    transition: box-shadow 0.1s, transform 0.1s, background-color 0.1s;
+    transition: box-shadow $animate-speed, transform $animate-speed, background-color $animate-speed;
 
     &:not(.Disabled):hover {
-        box-shadow: 0.25rem 0.25rem 0 0 #dd0;
+        box-shadow: 0.25rem 0.25rem 0 0 #c2b531;
         transform: scale(1.05);
 
         .Icon > img {            
-            filter: drop-shadow(0.25rem 0.25rem rgba(#dd0, 0.25));
+            filter: drop-shadow(0.25rem 0.25rem rgba(#c2b531, 0.25));
         }
     }
 
