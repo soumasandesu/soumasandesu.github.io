@@ -60,37 +60,4 @@
         }
     }
 
-    .ThemeToggle {
-        display: block;
-        position: fixed;
-        right: 1rem;
-        top: 1rem;
-        text-align: right;
-
-        button {
-            background-color: transparent;
-            color: inherit;
-            border: 0;
-
-            font: {
-                family: inherit;
-                size: 1rem;
-            }
-
-            filter: grayscale(1) brightness(0) contrast(0);
-
-            cursor: pointer;
-            padding: 0.25rem;
-            transition: opacity 0.1s;
-
-            &.Active {
-                border: {
-                    color: $primary-color;
-                    radius: 0.25rem;
-                    style: solid;
-                    width: 1px;
-                }
-            }
-        }
-    }
 }
