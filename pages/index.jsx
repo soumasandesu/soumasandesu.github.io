@@ -6,7 +6,6 @@ import Header from "@/components/Header";
 import Section from "@/components/Section";
 import Button from "@/components/Button";
 import Footer from "@/components/Footer";
-import { Collapsed as SelfIntroCollapsed } from "@/components/SelfIntro";
 
 export async function getStaticProps() {
   const buildDate = new Date().toISOString().split('T')[0];
