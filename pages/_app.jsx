@@ -1,5 +1,5 @@
 import PagesNavigator from "@/components/PagesNavigator";
-import ThemeToggle from "/components/ThemeToggle";
+import ThemeToggle from "@/components/ThemeToggle";
 import "@/styles/_app.scss";
 
 const newTab = { target: "_blank" };
