@@ -10,7 +10,7 @@ $lines: 2;
     min-height: calc(100vh - #{$margin * 2 + 1.5em * $lines});
     max-width: 448px;
     margin: 0 auto $margin auto;
-    padding: 0 $margin;
+    padding: 0 calc($margin * 2);
 
     // border: 1px solid #444;
 
